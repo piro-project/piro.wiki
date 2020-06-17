@@ -1,2 +1,2 @@
 Welcome to the piro wiki!
-![](images/piro.png)
+![](https://github.com/abnormalend/piro/images/piro.png)
